@@ -1,4 +1,4 @@
-export const SITE_URL = "https://adamahmed.dev";
+export const SITE_URL = "https://adam-shawky.netlify.app";
 
 export const sections = [
   { id: "experience", label: "Experience" },
