@@ -151,6 +151,17 @@ export const projects: Project[] = [
     demoHref: "/projects/muscleup-demo.mp4",
   },
   {
+    slug: "live-screen-pond",
+    title: "Live Screen Pond",
+    tagline: "A live koi pond wallpaper for Mac, where the fish dance to music",
+    description:
+      "A native macOS app that draws a koi pond behind the desktop icons. The fish flee the mouse and play dead when caught, and when one of two chosen songs plays they perform a choreographed show in time with it: a street party with a singing koi, or a slow show in the dark with spotlights. A Core Audio tap listens for bass hits, and a beat clock tests a range of tempos against the last 12 seconds to stay on the beat. Every fish, ripple and light is drawn live with Metal shaders, with no image or video files. No third-party dependencies; 35 XCTest tests.",
+    category: "systems",
+    tech: ["Swift", "Metal", "Core Audio", "AppKit", "XCTest"],
+    href: "https://github.com/Adam-Shawky23/Live-Screen-Pond",
+    demoHref: "/projects/live-screen-pond-demo.mp4",
+  },
+  {
     slug: "fresh-cut-hairstyle-tryon",
     title: "Fresh Cut",
     tagline: "AI hairstyle try-on for a real barbershop",
